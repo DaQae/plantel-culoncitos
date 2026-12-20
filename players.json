@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "number": 1,
+    "name": "Lucas Herrera",
+    "position": "Portero",
+    "nationality": "ARG",
+    "age": 27,
+    "apps": 24,
+    "goals": 0,
+    "assists": 1,
+    "bio": "Reflejos bajo palos y buen juego con los pies en salida."
+  },
+  {
+    "id": 2,
+    "number": 4,
+    "name": "Mateo Silva",
+    "position": "Defensa",
+    "nationality": "URU",
+    "age": 25,
+    "apps": 22,
+    "goals": 2,
+    "assists": 1,
+    "bio": "Central agresivo en el anticipo y fuerte en el juego aéreo."
+  },
+  {
+    "id": 3,
+    "number": 2,
+    "name": "Nicolás Paredes",
+    "position": "Defensa",
+    "nationality": "ESP",
+    "age": 23,
+    "apps": 19,
+    "goals": 1,
+    "assists": 4,
+    "bio": "Lateral de largo recorrido con precisión en el centro."
+  },
+  {
+    "id": 4,
+    "number": 8,
+    "name": "Enzo Morales",
+    "position": "Mediocampo",
+    "nationality": "ARG",
+    "age": 24,
+    "apps": 26,
+    "goals": 5,
+    "assists": 8,
+    "bio": "Organizador del ritmo, rompe líneas con pase filtrado."
+  },
+  {
+    "id": 5,
+    "number": 6,
+    "name": "Samuel Boateng",
+    "position": "Mediocampo",
+    "nationality": "GHA",
+    "age": 26,
+    "apps": 21,
+    "goals": 3,
+    "assists": 3,
+    "bio": "Pivote recuperador que cubre amplios sectores del campo."
+  },
+  {
+    "id": 6,
+    "number": 10,
+    "name": "Julián Costa",
+    "position": "Delantero",
+    "nationality": "BRA",
+    "age": 22,
+    "apps": 25,
+    "goals": 14,
+    "assists": 7,
+    "bio": "Extremo desequilibrante en el uno contra uno y finalización."
+  },
+  {
+    "id": 7,
+    "number": 9,
+    "name": "Tomás Benítez",
+    "position": "Delantero",
+    "nationality": "COL",
+    "age": 28,
+    "apps": 23,
+    "goals": 16,
+    "assists": 4,
+    "bio": "Referencia en el área con movilidad entre centrales."
+  }
+]

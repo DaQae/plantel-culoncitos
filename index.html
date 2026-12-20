@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plantel del Club — Roster</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#home">
+        <span class="badge-shield">FC</span>
+        <span>Plantel Oficial</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#home" data-route="home" class="active">Inicio</a>
+        <a href="#plantel" data-route="plantel">Plantel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <span class="hero-tag">Temporada 2026/27</span>
+      <h1>Roster y estadísticas del primer equipo</h1>
+      <p>
+        Sitio estático en HTML, CSS y JavaScript puro listo para subir a GitHub Pages.
+        Filtra por posición, busca por nombre o dorsal y abre la ficha de cada jugador.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#plantel">Ver plantel completo</a>
+      </div>
+      <div class="stats-bar" id="summary-stats"></div>
+    </section>
+
+    <section id="plantel">
+      <div class="section-head">
+        <div>
+          <h2>Plantel</h2>
+          <p class="meta" id="visible-count">Cargando jugadores...</p>
+        </div>
+      </div>
+
+      <div class="controls" role="group" aria-label="Filtros por posición">
+        <button class="filter-btn active" data-pos="Todos">Todos</button>
+        <button class="filter-btn" data-pos="Portero">Porteros</button>
+        <button class="filter-btn" data-pos="Defensa">Defensas</button>
+        <button class="filter-btn" data-pos="Mediocampo">Mediocampo</button>
+        <button class="filter-btn" data-pos="Delantero">Delanteros</button>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Buscar por nombre o #dorsal..."
+          aria-label="Buscar jugador"
+        />
+      </div>
+
+      <div class="grid" id="roster-grid"></div>
+    </section>
+  </main>
+
+  <dialog id="player-modal">
+    <div class="modal-head">
+      <div>
+        <span class="pos-pill" id="modal-pos"></span>
+        <h3 id="modal-name" style="margin: 8px 0 2px;"></h3>
+        <div class="meta" id="modal-meta"></div>
+      </div>
+      <button class="close-btn" id="close-modal" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="metrics">
+      <div><strong id="modal-apps">0</strong><span>Partidos</span></div>
+      <div><strong id="modal-goals">0</strong><span>Goles</span></div>
+      <div><strong id="modal-assists">0</strong><span>Asistencias</span></div>
+    </div>
+    <p id="modal-bio" class="meta" style="margin: 0;"></p>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
