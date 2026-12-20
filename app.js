@@ -14,7 +14,8 @@ function initials(name) {
 function renderStats() {
   if (!roster.length) return;
   const totalGoals = roster.reduce((acc, p) => acc + p.goals, 0);
-  const avgAge = (roster.reduce((acc, p) => acc + p.age, 0) / roster.length).toFixed(1);
+  const ages = roster.map(p => p.age).filter(a => typeof a === "number");
+const avgAge = ages.length ? (ages.reduce((acc, a) => acc + a, 0) / ages.length).toFixed(1) : "—";
   statsEl.innerHTML = `
     <div class="stat-card"><strong>${roster.length}</strong><span>Jugadores activos</span></div>
     <div class="stat-card"><strong>${totalGoals}</strong><span>Goles en la temporada</span></div>
@@ -49,7 +50,7 @@ function renderRoster() {
         <span class="dorsal">#${p.number}</span>
         <span class="pos-pill">${p.position}</span>
       </div>
-      <div class="avatar">${initials(p.name)}</div>
+      <div class="meta">${p.nationality} · ${p.Ligas || p.exp || "Sin liga"}</div>
       <div>
         <h3>${p.name}</h3>
         <div class="meta">${p.nationality} · ${p.age} años</div>
@@ -63,7 +64,7 @@ function openPlayerModal(id) {
   if (!p) return;
   document.getElementById("modal-pos").textContent = p.position;
   document.getElementById("modal-name").textContent = `#${p.number} ${p.name}`;
-  document.getElementById("modal-meta").textContent = `${p.nationality} · ${p.age} años`;
+  document.getElementById("modal-meta").textContent = `${p.nationality} · ${p.Ligas || p.exp || "Sin liga"}`;
   document.getElementById("modal-apps").textContent = p.apps;
   document.getElementById("modal-goals").textContent = p.goals;
   document.getElementById("modal-assists").textContent = p.assists;
