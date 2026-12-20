@@ -14,12 +14,10 @@ function initials(name) {
 function renderStats() {
   if (!roster.length) return;
   const totalGoals = roster.reduce((acc, p) => acc + p.goals, 0);
-  const ages = roster.map(p => p.age).filter(a => typeof a === "number");
 const avgAge = ages.length ? (ages.reduce((acc, a) => acc + a, 0) / ages.length).toFixed(1) : "—";
   statsEl.innerHTML = `
     <div class="stat-card"><strong>${roster.length}</strong><span>Jugadores activos</span></div>
     <div class="stat-card"><strong>${totalGoals}</strong><span>Goles en la temporada</span></div>
-    <div class="stat-card"><strong>${avgAge}</strong><span>Edad promedio</span></div>
   `;
 }
 
@@ -50,10 +48,8 @@ function renderRoster() {
         <span class="dorsal">#${p.number}</span>
         <span class="pos-pill">${p.position}</span>
       </div>
-      <div class="meta">${p.nationality} · ${p.Ligas || p.exp || "Sin liga"}</div>
       <div>
         <h3>${p.name}</h3>
-        <div class="meta">${p.nationality} · ${p.age} años</div>
       </div>
     </article>
   `).join("");
